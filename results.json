@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-06-23T00:00:00Z",
+  "tournament": "FIFA World Cup 2026",
+  "note": "Group stage matchdays 1 & 2 complete. Matchday 3 in progress. Knockout stage TBD.",
+  "groups": {
+    "A": {
+      "A1": { "a": 2, "b": 0, "final": true, "teams": "Mexico vs South Africa", "date": "Jun 11" },
+      "A2": { "a": 2, "b": 1, "final": true, "teams": "South Korea vs Czechia", "date": "Jun 11" },
+      "A3": { "a": 1, "b": 1, "final": true, "teams": "Czechia vs South Africa", "date": "Jun 18" },
+      "A4": { "a": 1, "b": 0, "final": true, "teams": "Mexico vs South Korea", "date": "Jun 18" }
+    },
+    "B": {
+      "B1": { "a": 1, "b": 1, "final": true, "teams": "Canada vs Bosnia and Herzegovina", "date": "Jun 12" },
+      "B2": { "a": 1, "b": 1, "final": true, "teams": "Switzerland vs Qatar", "date": "Jun 13" },
+      "B3": { "a": 4, "b": 1, "final": true, "teams": "Switzerland vs Bosnia and Herzegovina", "date": "Jun 18" },
+      "B4": { "a": 6, "b": 0, "final": true, "teams": "Canada vs Qatar", "date": "Jun 18" }
+    },
+    "C": {
+      "C1": { "a": 1, "b": 1, "final": true, "teams": "Brazil vs Morocco", "date": "Jun 13" },
+      "C2": { "a": 1, "b": 0, "final": true, "teams": "Scotland vs Haiti", "date": "Jun 13" },
+      "C3": { "a": 1, "b": 0, "final": true, "teams": "Morocco vs Scotland", "date": "Jun 19" },
+      "C4": { "a": 3, "b": 0, "final": true, "teams": "Brazil vs Haiti", "date": "Jun 19" }
+    },
+    "D": {
+      "D1": { "a": 4, "b": 1, "final": true, "teams": "USA vs Paraguay", "date": "Jun 12" },
+      "D2": { "a": 2, "b": 0, "final": true, "teams": "Australia vs Turkiye", "date": "Jun 13" },
+      "D3": { "a": 2, "b": 0, "final": true, "teams": "USA vs Australia", "date": "Jun 19" },
+      "D4": { "a": 1, "b": 0, "final": true, "teams": "Paraguay vs Turkiye", "date": "Jun 19" }
+    },
+    "E": {
+      "E1": { "a": 7, "b": 1, "final": true, "teams": "Germany vs Curacao", "date": "Jun 14" },
+      "E2": { "a": 1, "b": 0, "final": true, "teams": "Ivory Coast vs Ecuador", "date": "Jun 14" },
+      "E3": { "a": 2, "b": 1, "final": true, "teams": "Germany vs Ivory Coast", "date": "Jun 20" },
+      "E4": { "a": 0, "b": 0, "final": true, "teams": "Ecuador vs Curacao", "date": "Jun 20" }
+    },
+    "F": {
+      "F1": { "a": 2, "b": 2, "final": true, "teams": "Netherlands vs Japan", "date": "Jun 14" },
+      "F2": { "a": 5, "b": 1, "final": true, "teams": "Sweden vs Tunisia", "date": "Jun 14" },
+      "F3": { "a": 5, "b": 1, "final": true, "teams": "Netherlands vs Sweden", "date": "Jun 20" },
+      "F4": { "a": 4, "b": 0, "final": true, "teams": "Japan vs Tunisia", "date": "Jun 20" }
+    },
+    "G": {
+      "G1": { "a": 0, "b": 0, "final": true, "teams": "Belgium vs New Zealand", "date": "Jun 15" },
+      "G2": { "a": 1, "b": 1, "final": true, "teams": "Egypt vs Belgium", "date": "Jun 15" },
+      "G3": { "a": 2, "b": 2, "final": true, "teams": "New Zealand vs Iran", "date": "Jun 15" },
+      "G4": { "a": 0, "b": 0, "final": true, "teams": "Belgium vs Iran", "date": "Jun 21" },
+      "G5": { "a": 3, "b": 1, "final": true, "teams": "New Zealand vs Egypt", "date": "Jun 22" }
+    },
+    "H": {
+      "H1": { "a": 0, "b": 0, "final": true, "teams": "Spain vs Cabo Verde", "date": "Jun 15" },
+      "H2": { "a": 1, "b": 1, "final": true, "teams": "Uruguay vs Saudi Arabia", "date": "Jun 15" },
+      "H3": { "a": 2, "b": 2, "final": true, "teams": "Cabo Verde vs Uruguay", "date": "Jun 22" },
+      "H4": { "a": 4, "b": 0, "final": true, "teams": "Spain vs Saudi Arabia", "date": "Jun 21" }
+    },
+    "I": {
+      "I1": { "a": 3, "b": 1, "final": true, "teams": "France vs Senegal", "date": "Jun 16" },
+      "I2": { "a": 4, "b": 1, "final": true, "teams": "Norway vs Iraq", "date": "Jun 16" },
+      "I3": { "a": 3, "b": 0, "final": true, "teams": "France vs Iraq", "date": "Jun 22" },
+      "I4": { "a": 3, "b": 2, "final": true, "teams": "Norway vs Senegal", "date": "Jun 23" }
+    },
+    "J": {
+      "J1": { "a": 3, "b": 0, "final": true, "teams": "Argentina vs Algeria", "date": "Jun 16" },
+      "J2": { "a": 3, "b": 1, "final": true, "teams": "Austria vs Jordan", "date": "Jun 16" },
+      "J3": { "a": 2, "b": 0, "final": true, "teams": "Argentina vs Austria", "date": "Jun 22" },
+      "J4": { "a": 2, "b": 1, "final": true, "teams": "Jordan vs Algeria", "date": "Jun 22" }
+    },
+    "K": {
+      "K1": { "a": 1, "b": 1, "final": true, "teams": "Portugal vs DR Congo", "date": "Jun 17" },
+      "K2": { "a": 3, "b": 1, "final": true, "teams": "Colombia vs Uzbekistan", "date": "Jun 17" }
+    },
+    "L": {
+      "L1": { "a": 4, "b": 2, "final": true, "teams": "England vs Croatia", "date": "Jun 17" },
+      "L2": { "a": 1, "b": 0, "final": true, "teams": "Ghana vs Panama", "date": "Jun 17" }
+    }
+  },
+  "knockout": {}
+}
